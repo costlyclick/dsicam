@@ -33,3 +33,6 @@ Plenty of configuration and fun sleep deprived ideas
 You guys had a lot of positive feedback on my music app. Give it a try. Let me know what you think and what is missing!
 
 Disclaimer: This is Claude Slop as usual. I've had over 200 builds that are all tested on real hardware before sharing this with you. My level of care is always high. I won't put out anything I'm not proud of. Have fun!
+
+<img width="679" height="691" alt="image" src="https://github.com/user-attachments/assets/320ac131-5d29-43b6-b8d3-aa83cbd44162" />
+
