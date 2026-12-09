@@ -34,5 +34,4 @@ You guys had a lot of positive feedback on my music app. Give it a try. Let me k
 
 Disclaimer: This is Claude Slop as usual. I've had over 200 builds that are all tested on real hardware before sharing this with you. My level of care is always high. I won't put out anything I'm not proud of. Have fun!
 
-<img width="679" height="691" alt="image" src="https://github.com/user-attachments/assets/320ac131-5d29-43b6-b8d3-aa83cbd44162" />
-
+<img width="676" height="690" alt="image" src="https://github.com/user-attachments/assets/4b8662b9-a8c3-450f-90c3-d9ad6ec40495" />
